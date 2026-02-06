@@ -1,0 +1,8 @@
+
+{
+  "name": "Disiplin Jubilee Kemayoran",
+  "description": "Sistem terpadu monitor poin dan ketertiban siswa SMA Jubilee dengan fitur otentikasi guru dan wali kelas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
